@@ -1,6 +1,5 @@
-cat > README.md <<'EOF'
 Hello World, I am Arman
-**Data Analyst & ML Engineer** focused on signal processing, time-series modeling, and model deployment.
+**Data Analyst & ML Engineer** focused on signal processing, time-series data, and model deployment.
 - 🎓 M.Sc. Computer Science (TU Clausthal)
 - 🔬 Research interests: vibration signals, Energy Management systems 
 - 💼 Interests: business analytics, marketing, finance, machinery, aerospace
