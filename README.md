@@ -1,4 +1,5 @@
 Hello World, I am Arman
+
 **Data Analyst & ML Engineer** focused on signal processing, time-series data, and model deployment.
 - 🎓 M.Sc. Computer Science (TU Clausthal)
 - 🔬 Research interests: vibration signals, Energy Management systems 
