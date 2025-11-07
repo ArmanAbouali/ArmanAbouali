@@ -6,4 +6,5 @@ Hello World, I am Arman
 - 💼 Interests: business analytics, marketing, finance, machinery, aerospace
 - 🛠️ Stack: Python, pandas, NumPy, scikit-learn, TensorFlow, SQL
 - ✉️  Contact: via LinkedIn or Email
+  
 Open to data analysis, ML engineering, and researcher (assistant) roles.
